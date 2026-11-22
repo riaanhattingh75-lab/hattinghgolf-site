@@ -427,3 +427,39 @@ code { font-size: .88em; color: var(--gold); }
 }
 
 .youtube-placeholder{color:var(--muted);font-size:.95rem}
+
+/* Housefile shortcut band */
+.housefile-band {
+  padding: 28px 0 8px;
+}
+.housefile-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.housefile-card h2 {
+  font-size: 1.15rem;
+  font-weight: 900;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+  margin: 4px 0 6px;
+  line-height: 1.15;
+}
+.housefile-card p {
+  color: var(--muted);
+  margin: 0;
+  max-width: 46ch;
+  font-size: .95rem;
+}
+.housefile-card .btn {
+  flex: 0 0 auto;
+}
+@media (max-width: 720px) {
+  .housefile-card .btn { width: 100%; }
+}
