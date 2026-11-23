@@ -463,3 +463,17 @@ code { font-size: .88em; color: var(--gold); }
 @media (max-width: 720px) {
   .housefile-card .btn { width: 100%; }
 }
+
+/* Swing video analysis list */
+.analysis-prices { align-items: stretch; margin-bottom: 28px; }
+.analysis-prices .card { height: auto; }
+.analysis-prices .price { margin: 8px 0 10px; }
+.price-unit {
+  font-size: .95rem; font-weight: 700; color: var(--muted);
+  letter-spacing: 0;
+}
+.analysis-list {
+  max-width: 72ch;
+  margin-top: 0;
+}
+.analysis-list li { font-size: 1.02rem; }
