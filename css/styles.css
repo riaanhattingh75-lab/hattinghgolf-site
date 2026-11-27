@@ -478,7 +478,7 @@ code { font-size: .88em; color: var(--gold); }
 }
 .analysis-list li { font-size: 1.02rem; }
 
-/* Our Players gallery and Cas congratulations — first section on the homepage */
+/* Device Users gallery and Cas congratulations — first section on the homepage */
 .players-section { padding-top: clamp(24px, 4vw, 40px); padding-bottom: clamp(36px, 6vw, 64px); }
 .cas-feature {
   display: grid;
