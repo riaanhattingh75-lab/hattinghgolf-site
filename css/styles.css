@@ -418,6 +418,7 @@ code { font-size: .88em; color: var(--gold); }
   color: #fff; background: var(--red); font-weight: 900; margin-left: 4px;
 }
 .nav a.nav-book:hover { background: var(--red-bright); color: #fff; }
+.nav a.nav-gift { color: var(--gold); font-weight: 800; }
 .nav a.nav-swing { color: var(--gold); font-weight: 800; }
 .tips { list-style: none; display: grid; gap: 10px; margin-top: 14px; }
 .tips li {
